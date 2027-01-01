@@ -10,8 +10,8 @@ with the problem it solves, how to install it and an example.
 
 | Repository | What it does |
 |---|---|
-| [navis-piping-line-report](https://github.com/ronyrp2140/navis-piping-line-report) | Navisworks add-in that reviews piping lines and their components and exports Excel line reports and revision differences. |
-| [piping-clearance-checker](https://github.com/ronyrp2140/piping-clearance-checker) | Navisworks add-in that checks piping clearances against editable rules and compares findings between revisions. |
+| [navis-piping-line-report](https://github.com/ronyrp2140/navis-piping-line-report) | Checking piping lines in Navisworks item by item and copying properties into Excel is slow. Add-in that reviews lines and components, jumps to them in the model, and exports Excel line reports and revision differences. |
+| [piping-clearance-checker](https://github.com/ronyrp2140/piping-clearance-checker) | Checking piping clearances by measuring clashes one by one is slow and depends on who checks. Navisworks add-in that checks clearances against editable rules, lists findings with comments, and compares revisions. |
 
 ## What I work with
 
